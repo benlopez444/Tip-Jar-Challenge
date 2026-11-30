@@ -12,10 +12,15 @@ My first version (`src/TipJar.sol`) was a single tip jar: anyone could tip ETH, 
 
 | Contract | Address |
 |---|---|
-| TipJarV2 | `0x...` ([Etherscan](https://sepolia.etherscan.io/address/0x...)) |
-| MockUSDC | `0x...` ([Etherscan](https://sepolia.etherscan.io/address/0x...)) |
+| TipJarV2 | `0x9406F371f347c2F9a52fe776776Ef00d229029ce` ([Etherscan](https://sepolia.etherscan.io/address/0x9406F371f347c2F9a52fe776776Ef00d229029ce)) |
+| MockUSDC | `0x4b4A6f90a316f6f8865a55C0D9Ab1cBE9CEf6BD9` ([Etherscan](https://sepolia.etherscan.io/address/0x4b4A6f90a316f6f8865a55C0D9Ab1cBE9CEf6BD9)) |
 
-Example transactions: register `0x...`, tip `0x...`, withdraw `0x...`
+Demo transactions (all from `./demo.sh`):
+- Register creator: [0xeb399c04…](https://sepolia.etherscan.io/tx/0xeb399c0425e75a885b8d09390f7e5a7d0ee09db20e292523ff1b1f3b12702551)
+- Tip 0.001 ETH: [0xffb661da…](https://sepolia.etherscan.io/tx/0xffb661da873a52db8360d2a611149a99dbd445442d0cbcc891a919046df5c242)
+- Tip 10 mUSDC: [0x6e2ad697…](https://sepolia.etherscan.io/tx/0x6e2ad69707ed8277c39604970fca2e8ea55ad332d6fe92ffc3f73eab2ea8c4e7)
+- Withdraw ETH: [0xc0da09cf…](https://sepolia.etherscan.io/tx/0xc0da09cfbfd800a8b57ac5f4bc4687d9a1f46d791274aeff1a2e81b240676474)
+- Withdraw mUSDC: [0xe2247d23…](https://sepolia.etherscan.io/tx/0xe2247d2393170eaaebf708e5849ecdfac71d0fe7c9b9c2fa2d0c1d55e6cfcca2)
 
 ## Architecture
 
